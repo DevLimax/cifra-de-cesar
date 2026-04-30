@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --tamanho-da-font:1.4rem;
+    --cor-da-fonte:white;
+    --raio-borda:5px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+
+    font-family: 'Montserrat', monospace;
+}
+
+body {
+    background: #0F2027;  /* fallback for old browsers */
+    background: -webkit-linear-gradient(to right, #2C5364, #203A43, #0F2027);  /* Chrome 10-25, Safari 5.1-6 */
+    background: linear-gradient(to right, #2C5364, #203A43, #0F2027); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+    color: #fff;
+
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+}
+
+.destaque {
+    font-weight: 900;
+    font-size: 2.5rem;
+
+    margin-bottom: 15px;
+}
+
+.imagem {
+    height: 180px;
+    border-radius: 50%;
+    margin-bottom: 25px;
+}
+
+.campo {
+    display: flex;
+    align-items: center;
+    font-size: var(--tamanho-da-font);
+}
+
+.entrada {
+    outline: none;
+    padding: 5px 10px;
+    margin: 10px 20px;
+    font-size: var(--tamanho-da-font);
+    color: var(--cor-da-fonte);
+    border-radius: var(--raio-borda);
+    border: solid 1px #0009;
+    background-color: #0005;
+}
+
+.botao {
+    background-color: rgb(14, 194, 44);
+    margin-top: 20px;
+    padding: 10px 35px;
+    border: none;
+    border-radius: 200px;
+    color: var(--cor-da-fonte);
+    font-size: var(--tamanho-da-font);
+}
+
+.invisivel {
+    display: none;
+}
+
+#resposta {
+    margin-top: 20px;
+    font-weight: 700;
+    font-size: var(--tamanho-da-font);
+    padding: 15px 30px;
+
+    border: 1px solid #0009;
+    background-color: #0005;
+    border-radius: var(--raio-borda);
+}
