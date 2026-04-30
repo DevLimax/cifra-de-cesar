@@ -64,7 +64,9 @@
                 if (letra === ' ') {
                     return letra;
                 }
-                return letra.replace(letra, novaLista[idxLetra]);
+
+                const novaLetra = novaLista[idxLetra]
+                return novaLetra ?? letra;
             })
 
             const resposta = document.querySelector('#resposta');
